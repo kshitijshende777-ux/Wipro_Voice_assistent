@@ -4,12 +4,10 @@ Talk to your webcam. The agent watches a live video stream and listens continuou
 
 | Phase | What | Write-up |
 |---|---|---|
-| 1 | Streaming ingestion (one duplex WebSocket) + Silero VAD | [docs/phase1.md](docs/phase1.md) |
-| 2 | Dynamic visual buffering + token-budgeted context packing | [docs/phase2.md](docs/phase2.md) |
-| 3 | Pipelined streaming ASR → VLM → TTS, TTFAB benchmarks | [docs/phase3.md](docs/phase3.md) |
-| 4 | Barge-in cancellation + final optimisation | [docs/phase4.md](docs/phase4.md) |
-| | **Full report** | [docs/REPORT.md](docs/REPORT.md) |
-| | Demo video shot list | [docs/demo_script.md](docs/demo_script.md) |
+| 1 | Streaming ingestion (one duplex WebSocket) + Silero VAD |
+| 2 | Dynamic visual buffering + token-budgeted context packing |
+| 3 | Pipelined streaming ASR → VLM → TTS, TTFAB benchmarks | 
+| 4 | Barge-in cancellation + final optimisation |
 
 ## Quick start on Windows
 
