@@ -1,0 +1,7 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+websockets>=13
+onnxruntime>=1.18
+numpy>=1.26
+pillow>=10
+httpx>=0.27
