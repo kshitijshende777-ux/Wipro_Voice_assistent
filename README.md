@@ -2,7 +2,7 @@
 
 Talk to your webcam. The agent watches a live video stream and listens continuously. It is designed to minimise time to first audio byte (TTFAB) and supports interruption (barge-in). Performance depends on network conditions and provider latency; use live benchmarks before making latency claims.
 
-| Phase | What | Write-up |
+| Phase | What |
 |---|---|---|
 | 1 | Streaming ingestion (one duplex WebSocket) + Silero VAD |
 | 2 | Dynamic visual buffering + token-budgeted context packing |
